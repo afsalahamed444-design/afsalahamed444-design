@@ -61,7 +61,7 @@ Currently seeking opportunities as a:
 # 🛠 Languages & Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,py,flask,java,mysql,sqlite,supabase,git,github,powerbi,figma&perline=8"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,py,flask,java,mysql,sqlite,supabase,git,github,powerbi"/>
 </p>
 
 <div align="center">
