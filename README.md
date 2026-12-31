@@ -38,6 +38,8 @@ During a Full-Stack Development Internship, I worked on responsive interfaces, R
 
 I have also developed projects using React, Node.js, Flask, Python, SQL, and Power BI.
 
+🌐 **Portfolio:** [Explore My Portfolio](https://afsalahamed444-design.github.io/Portfolio/)
+
 Currently seeking opportunities as a:
 
 - Software Developer
