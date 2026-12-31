@@ -99,6 +99,21 @@ SQL • REST APIs • Responsive Web Design • Pandas • NumPy • Matplotlib 
 
 # 🚀 Featured Projects
 
+## AI GitHub Portfolio Analyzer
+
+A full-stack web app that scores public GitHub profiles and gives AI-generated career advice for a chosen job role.
+
+Features
+Portfolio Score with Skill Charts
+Role-Based Skill Gap Analysis
+AI Improvement Advice (Gemini)
+JWT Authentication with Saved Report History
+Admin Dashboard for Usage Stats
+
+Tech: React, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Docker, Gemini API
+
+🔗 Repository Link | Live Demo
+
 ## ResumeForge Pro
 
 A full-stack ATS Resume Builder that helps users create structured resumes and check keyword alignment.
