@@ -101,18 +101,17 @@ SQL • REST APIs • Responsive Web Design • Pandas • NumPy • Matplotlib 
 
 ## AI GitHub Portfolio Analyzer
 
-A full-stack web app that scores public GitHub profiles and gives AI-generated career advice for a chosen job role.
+- Full-stack web app that scores public GitHub profiles and gives AI career advice for a chosen job role
+- Portfolio score with skill charts and activity charts
+- Role-based skill gap analysis
+- AI improvement advice using the Gemini API
+- JWT login with saved report history
+- Admin dashboard for users and usage stats
+- Deployed live on Vercel, Render and Neon
 
-Features
-Portfolio Score with Skill Charts
-Role-Based Skill Gap Analysis
-AI Improvement Advice (Gemini)
-JWT Authentication with Saved Report History
-Admin Dashboard for Usage Stats
+**Tech:** React, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Docker, Gemini API
 
-Tech: React, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Docker, Gemini API
-
-🔗 Repository Link | Live Demo
+🔗 [Repository Link](https://github.com/afsalahamed444-design/ai-github-portfolio-analyzer) | [Live Demo](https://ai-github-portfolio-analyzer-kappa.vercel.app)
 
 ## ResumeForge Pro
 
